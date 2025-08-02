@@ -1,0 +1,15 @@
+data:
+  path: "data/timeseries.csv"
+  window_size: 50
+  anomaly_ratio: 0.05
+models:
+  isolation_forest:
+    n_estimators: 100
+    contamination: 0.05
+  autoencoder:
+    encoding_dim: 16
+    epochs: 50
+    learning_rate: 0.001
+    threshold_percentile: 95
+evaluation:
+  metrics: ["precision", "recall", "f1", "auc"]
